@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Step into Complex Web Development](./Step-into-Complex-Web-Development)
   * [Technology Stack Overview](./Technology-Stack-Overview)
   * [JavaScript & TypeScript](./JavaScript-&-TypeScript)
   * [Package Managers: PNPM & Workspace](./Package-Managers:-PNPM-&-Workspace)

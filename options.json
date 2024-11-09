@@ -8,6 +8,7 @@
     "exclude": [],
     "order": [
       "Home.md",
+      "Step-into-Complex-Web-Development.md",
       "Technology-Stack-Overview.md",
       "JavaScript-&-TypeScript.md",
       "Package-Managers:-PNPM-&-Workspace.md",
