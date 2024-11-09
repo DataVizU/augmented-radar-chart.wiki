@@ -1,0 +1,24 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "Technology-Stack-Overview.md",
+      "JavaScript-&-TypeScript.md",
+      "Package-Managers:-PNPM-&-Workspace.md",
+      "Code-Quality-Tools:-ESLint-&-Prettier.md",
+      "Why-Do-We-Need-These-Tools-and-Rules?.md",
+      "Understanding-JavaScript-Module-Formats.md"
+    ]
+  },
+  "separator": "~",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
