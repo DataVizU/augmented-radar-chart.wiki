@@ -10,11 +10,12 @@
       "Home.md",
       "Step-into-Complex-Web-Development.md",
       "Technology-Stack-Overview.md",
-      "JavaScript-&-TypeScript.md",
       "Package-Managers:-PNPM-&-Workspace.md",
+      "JavaScript-&-TypeScript.md",
+      "Build-Tools:-Vite-vs-Webpack-vs-Rollup.md",
+      "Understanding-JavaScript-Module-Formats.md",
       "Code-Quality-Tools:-ESLint-&-Prettier.md",
-      "Why-Do-We-Need-These-Tools-and-Rules?.md",
-      "Understanding-JavaScript-Module-Formats.md"
+      "Why-Do-We-Need-These-Tools-and-Rules?.md"
     ]
   },
   "separator": "~",
