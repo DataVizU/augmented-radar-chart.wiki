@@ -1,3 +1,5 @@
+# Step into Complex Web Development
+
 Welcome to our project wiki! This documentation serves two purposes:
 
 1. Technical documentation of the technologies and architecture used in this project
